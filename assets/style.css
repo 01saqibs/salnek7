@@ -90,6 +90,6 @@ footer :focus-visible,.shotband :focus-visible{outline-color:#fff}
 .app .btn{grid-column:1/-1;text-align:center;margin-top:10px}
 .info .wrap{grid-template-columns:1fr}
 .app.noicon{grid-template-columns:1fr}
-.app .soon{justify-self:start;margin-top:10px}
+.app .soon{grid-column:1/-1;justify-self:start;margin-top:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
