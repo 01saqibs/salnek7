@@ -1,0 +1,3 @@
+# GitHub Pages settings. Folders that start with "_" (such as _template) are not published.
+title: Salnek7
+exclude: [README.md, assets/fonts/OFL.txt]
