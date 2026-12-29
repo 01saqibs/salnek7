@@ -54,6 +54,12 @@ nav a:hover{color:var(--deep);text-decoration:underline}
 .apphero .icon{width:120px;height:120px;border-radius:27px;margin-bottom:26px}
 .apphero h1{font-size:clamp(38px,5vw,64px);font-weight:800;letter-spacing:-.03em}
 .apphero p{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:52ch;margin:18px 0 28px}
+.withart{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px 56px;align-items:center}
+.withart h1{font-size:clamp(36px,4vw,54px)}
+.feature{border-radius:28px;width:100%}
+.worldband{padding-bottom:0}
+.worldband .worlds{margin:0}
+.worldband li{background:var(--blue);color:#fff}
 .shotband{background:var(--blue);padding-block:clamp(32px,5vw,64px)}
 .shots{display:flex;gap:20px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity}
 .shots img{flex:none;height:min(560px,120vw);width:auto;max-width:none;border-radius:22px;scroll-snap-align:start}
@@ -81,7 +87,13 @@ footer a{color:#fff;padding-block:8px}
 footer span{padding-block:8px;color:#c6c9cf}
 footer :focus-visible,.shotband :focus-visible{outline-color:#fff}
 
+@media(min-width:900px){
+.shots.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;padding:0}
+.shots.four img{width:100%;height:auto}
+}
 @media(max-width:760px){
+.withart{grid-template-columns:1fr}
+.feature{border-radius:20px}
 .hero .wrap{grid-template-columns:1fr;grid-template-rows:auto;height:auto;gap:28px;padding-top:28px}
 .hero .mark{width:min(78%,330px);margin:0 0 -90px;justify-self:end}
 .app{grid-template-columns:88px minmax(0,1fr);align-items:start}
