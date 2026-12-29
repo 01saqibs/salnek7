@@ -6,6 +6,7 @@ The Salnek7 apps portfolio, with a page, privacy policy, terms and account delet
 | --- | --- |
 | `index.html` | Home page with the list of apps |
 | `privacy/`, `terms/` | Policies for this website |
+| `404.html` | Shown for a wrong address. Its links start with `/salnek7/`, so change them if you move to your own domain |
 | `apps/<app>/` | One folder per app |
 | `_template/` | Starting point for a new app (not published) |
 | `assets/` | Styles, font and logos |
