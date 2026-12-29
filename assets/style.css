@@ -36,6 +36,10 @@ nav a:hover{color:var(--deep);text-decoration:underline}
 .app p{margin:8px 0 6px;color:var(--soft);max-width:56ch}
 .links{display:flex;flex-wrap:wrap;gap:0 20px;font-size:15px}
 .links a{padding-block:8px}
+.app.noicon{grid-template-columns:minmax(0,1fr) auto}
+.soon{display:inline-block;border:2px solid var(--blue);color:var(--deep);font-weight:650;padding:10px 22px;border-radius:999px}
+.worlds{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.worlds li{background:#fff;color:var(--ink);font-size:clamp(18px,1.8vw,24px);font-weight:650;padding:14px 26px;border-radius:999px}
 .empty{font-size:clamp(20px,2.2vw,28px);line-height:1.35;max-width:32ch;margin:20px 0 0;text-wrap:pretty}
 .info{padding-block:clamp(48px,7vw,96px)}
 .info .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px 48px}
@@ -79,5 +83,7 @@ footer :focus-visible,.shotband :focus-visible{outline-color:#fff}
 .app{column-gap:20px}
 .app .btn{grid-column:1/-1;text-align:center;margin-top:10px}
 .info .wrap{grid-template-columns:1fr}
+.app.noicon{grid-template-columns:1fr}
+.app .soon{justify-self:start;margin-top:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

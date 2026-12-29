@@ -17,7 +17,7 @@ The Salnek7 apps portfolio, with a page, privacy policy, terms and account delet
 2. Add `icon.png` (512 × 512) and a `screenshots` folder to it.
 3. Replace every placeholder written in CAPITALS, such as `APP_NAME` and `CONTACT_EMAIL`.
 4. Follow the comments that say KEEP or DELETE, so that the policies match what the app really does.
-5. In `index.html`, copy the app card out of its comment, fill it in, and delete the "first app" line.
+5. In `index.html`, copy the app card from the comment into the list and fill it in.
 
 To check that no placeholder is left, run `grep -rnE '[A-Z]+_[A-Z_0-9]+' apps`. It should print nothing.
 
